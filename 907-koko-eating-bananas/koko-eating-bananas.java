@@ -14,7 +14,7 @@ class Solution {
         int result=-1;
         while(low<=high){
             int mid=(low+high)/2;
-            long requiredHours =fun(piles, mid, n);
+            long requiredHours =fun(piles, mid);
             
             if(requiredHours >h ){//no
                low=mid+1;
@@ -30,8 +30,9 @@ class Solution {
         
     }
 
-    public static long fun(int piles[], int mid, int n){
+    public static long fun(int piles[], int mid){
         long totalHours=0;
+        int n=piles.length;
         for(int i=0;i<n;i++){
             totalHours = totalHours +piles[i]/mid;
             if(piles[i]% mid!=0){
