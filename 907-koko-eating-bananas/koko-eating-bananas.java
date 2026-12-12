@@ -30,7 +30,8 @@ class Solution {
 
             if (requiredHours > h) {
                 low = mid + 1;
-            } else {
+            } 
+            else {
                 result = mid;
                 high = mid - 1;
             }
