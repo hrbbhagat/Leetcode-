@@ -26,21 +26,22 @@ class Solution {
         int count=0;
         int bouquets=0;
 
-        for(int i =0;i<bloomDay.length;i++){
-            if(bloomDay[i]<=mid){
-                count++;
+        // for(int i =0;i<bloomDay.length;i++){
+        //     if(bloomDay[i]<=mid){
+        //         count++;
 
-            }
-            else{
-                count=0;
-            }
-            if(count== k){
-                bouquets++;
-                count=0;
-            }
-        }
+        //     }
+        //     else{
+        //         count=0;
+        //     }
+        //     if(count== k){
+        //         bouquets++;
+        //         count=0;
+        //     }
+        // }
+        long requiredbouquet= fun(bloomDay,mid,n,k);
 
-        if(bouquets>=m){
+        if(requiredbouquet>=m){
             high=mid-1;
         }
         else{
@@ -54,23 +55,23 @@ class Solution {
         
     }
 
-    // public static long fun(int bloomDay[], int mid, int n){
-    //     int count=0;
-    //     int bouquets=0;
+    public static long fun(int bloomDay[], int mid, int n, int k){
+        int count=0;
+        int bouquets=0;
 
-    //     for(int i =0;i<bloomDay.length;i++){
-    //         if(bloomDay[i]<=mid){
-    //             count++;
+        for(int i =0;i<bloomDay.length;i++){
+            if(bloomDay[i]<=mid){
+                count++;
 
-    //         }
-    //         else{
-    //             count=0;
-    //         }
-    //         if(count== k){
-    //             bouquets++;
-    //             count=0;
-    //         }
-    //     }
-    //     return bouquets;
-    // }
+            }
+            else{
+                count=0;
+            }
+            if(count== k){
+                bouquets++;
+                count=0;
+            }
+        }
+        return bouquets;
+    }
 }
