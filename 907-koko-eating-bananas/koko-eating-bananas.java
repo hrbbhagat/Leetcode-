@@ -30,11 +30,11 @@ class Solution {
         
     }
 
-    public static long fun(int piles[], int speed, int n){
+    public static long fun(int piles[], int mid, int n){
         long totalHours=0;
         for(int i=0;i<n;i++){
-            totalHours = totalHours +piles[i]/speed;
-            if(piles[i]% speed!=0){
+            totalHours = totalHours +piles[i]/mid;
+            if(piles[i]% mid!=0){
                 totalHours++;
             }
             
